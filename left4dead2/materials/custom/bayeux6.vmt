@@ -1,0 +1,6 @@
+LightmappedGeneric
+{
+	$basetexture	custom/bayeux6
+	$surfaceprop	no_decal
+	$translucent	1
+}
